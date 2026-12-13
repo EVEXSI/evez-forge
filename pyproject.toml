@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evez-forge"
+version = "0.1.0"
+description = "The self-building product factory: harvest capability specs from a Hermes-class agent runtime, build standalone products from them, ship, sell, update, and code variants."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Steven V. Crawford-Maggard / EvezArt" }]
+keywords = ["product-factory", "autonomous-shipping", "hermes", "agent", "evez"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Software Development :: Code Generators",
+]
+
+[project.urls]
+Homepage = "https://github.com/EVEXSI/evez-forge"
+
+[project.scripts]
+forge = "evez_forge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evez_forge*"]

@@ -1,0 +1,34 @@
+{
+  "audience": "independent builders",
+  "author": "Steven V. Crawford-Maggard / EvezArt",
+  "commands": [
+    {
+      "help": "Run blender.",
+      "name": "run",
+      "output": "blender: ready."
+    }
+  ],
+  "label": "blender",
+  "license": "MIT",
+  "name": "blender",
+  "origin": "skill:/opt/data/plugins/blender/skills/blender/SKILL.md",
+  "price_tiers": [
+    {
+      "blurb": "Full source, MIT. Self-serve forever.",
+      "name": "Open",
+      "price": "$0"
+    },
+    {
+      "blurb": "Priority fixes, packaged releases, email support.",
+      "name": "Pro",
+      "price": "$19"
+    },
+    {
+      "blurb": "Custom variant coded for you in one turn.",
+      "name": "Foundry",
+      "price": "$79"
+    }
+  ],
+  "tagline": "Use when inspecting or editing Blender scenes through the official Blender Lab MCP server",
+  "version": "0.1.0"
+}

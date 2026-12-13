@@ -1,0 +1,34 @@
+{
+  "audience": "independent builders",
+  "author": "Steven V. Crawford-Maggard / EvezArt",
+  "commands": [
+    {
+      "help": "Run google_meet.",
+      "name": "run",
+      "output": "google_meet: ready."
+    }
+  ],
+  "label": "google_meet",
+  "license": "MIT",
+  "name": "google-meet",
+  "origin": "skill:/opt/data/plugins/google-meet/SKILL.md",
+  "price_tiers": [
+    {
+      "blurb": "Full source, MIT. Self-serve forever.",
+      "name": "Open",
+      "price": "$0"
+    },
+    {
+      "blurb": "Priority fixes, packaged releases, email support.",
+      "name": "Pro",
+      "price": "$19"
+    },
+    {
+      "blurb": "Custom variant coded for you in one turn.",
+      "name": "Foundry",
+      "price": "$79"
+    }
+  ],
+  "tagline": "Join a Google Meet call, transcribe live captions, optionally speak in realtime, and do the followup work afterwards",
+  "version": "0.1.0"
+}

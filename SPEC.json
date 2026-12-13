@@ -1,0 +1,49 @@
+{
+  "audience": "independent builders",
+  "author": "Steven V. Crawford-Maggard / EvezArt",
+  "commands": [
+    {
+      "help": "Reverse-engineer a runtime into product specs.",
+      "name": "harvest",
+      "output": "harvest ok"
+    },
+    {
+      "help": "Compile a spec into a tested standalone product.",
+      "name": "build",
+      "output": "build ok"
+    },
+    {
+      "help": "Tag and release a built product.",
+      "name": "ship",
+      "output": "ship ok"
+    },
+    {
+      "help": "Generate the storefront from the spec.",
+      "name": "sell",
+      "output": "sell ok"
+    }
+  ],
+  "label": "Evez Forge",
+  "license": "MIT",
+  "name": "evez-forge",
+  "origin": "",
+  "price_tiers": [
+    {
+      "blurb": "Full source, MIT. Self-serve forever.",
+      "name": "Open",
+      "price": "$0"
+    },
+    {
+      "blurb": "Priority fixes, packaged releases, email support.",
+      "name": "Pro",
+      "price": "$19"
+    },
+    {
+      "blurb": "Custom variant coded for you in one turn.",
+      "name": "Foundry",
+      "price": "$79"
+    }
+  ],
+  "tagline": "Break an agent runtime into products that build, ship, sell, update and code themselves.",
+  "version": "0.1.0"
+}

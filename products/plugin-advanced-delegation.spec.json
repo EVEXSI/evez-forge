@@ -1,0 +1,34 @@
+{
+  "audience": "independent builders",
+  "author": "Steven V. Crawford-Maggard / EvezArt",
+  "commands": [
+    {
+      "help": "Run advanced-delegation.",
+      "name": "run",
+      "output": "advanced-delegation: ready."
+    }
+  ],
+  "label": "advanced-delegation",
+  "license": "MIT",
+  "name": "plugin-advanced-delegation",
+  "origin": "plugin:/opt/data/plugins/advanced-delegation/plugin.yaml",
+  "price_tiers": [
+    {
+      "blurb": "Full source, MIT. Self-serve forever.",
+      "name": "Open",
+      "price": "$0"
+    },
+    {
+      "blurb": "Priority fixes, packaged releases, email support.",
+      "name": "Pro",
+      "price": "$19"
+    },
+    {
+      "blurb": "Custom variant coded for you in one turn.",
+      "name": "Foundry",
+      "price": "$79"
+    }
+  ],
+  "tagline": ">",
+  "version": "0.1.0"
+}

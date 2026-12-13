@@ -1,0 +1,34 @@
+{
+  "audience": "independent builders",
+  "author": "Steven V. Crawford-Maggard / EvezArt",
+  "commands": [
+    {
+      "help": "Run define-security-policy.",
+      "name": "run",
+      "output": "define-security-policy: ready."
+    }
+  ],
+  "label": "define-security-policy",
+  "license": "MIT",
+  "name": "define-security-policy",
+  "origin": "skill:/opt/data/plugins/hermes-security/skills/define-security-policy/SKILL.md",
+  "price_tiers": [
+    {
+      "blurb": "Full source, MIT. Self-serve forever.",
+      "name": "Open",
+      "price": "$0"
+    },
+    {
+      "blurb": "Priority fixes, packaged releases, email support.",
+      "name": "Pro",
+      "price": "$19"
+    },
+    {
+      "blurb": "Custom variant coded for you in one turn.",
+      "name": "Foundry",
+      "price": "$79"
+    }
+  ],
+  "tagline": "Use when defining or reviewing repository security policy.",
+  "version": "0.1.0"
+}

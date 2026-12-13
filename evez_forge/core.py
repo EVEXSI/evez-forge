@@ -196,6 +196,7 @@ def harvest(roots: list[str], out_dir: Path, limit: int = 24) -> dict:
         if i >= 12:
             break
 
+    specs = []
     written = []
     for key, cap in sorted(capabilities.items())[:limit]:
         first = cap["description"].split(". ")[0].strip()

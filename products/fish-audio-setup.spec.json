@@ -1,0 +1,34 @@
+{
+  "audience": "independent builders",
+  "author": "Steven V. Crawford-Maggard / EvezArt",
+  "commands": [
+    {
+      "help": "Run fish-audio-setup.",
+      "name": "run",
+      "output": "fish-audio-setup: ready."
+    }
+  ],
+  "label": "fish-audio-setup",
+  "license": "MIT",
+  "name": "fish-audio-setup",
+  "origin": "skill:/opt/data/plugins/fish-audio/skills/fish-audio-setup/SKILL.md",
+  "price_tiers": [
+    {
+      "blurb": "Full source, MIT. Self-serve forever.",
+      "name": "Open",
+      "price": "$0"
+    },
+    {
+      "blurb": "Priority fixes, packaged releases, email support.",
+      "name": "Pro",
+      "price": "$19"
+    },
+    {
+      "blurb": "Custom variant coded for you in one turn.",
+      "name": "Foundry",
+      "price": "$79"
+    }
+  ],
+  "tagline": "Set up Fish Audio voices for Hermes: key, provider, voice, model",
+  "version": "0.1.0"
+}

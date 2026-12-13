@@ -1,7 +1,6 @@
 # HARVEST REPORT
 
 {
-  "generated": "2026-12-13T05:11:35+00:00",
   "roots_scanned": [
     "/opt/data/.hermes",
     "/opt/data/plugins",

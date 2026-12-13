@@ -212,7 +212,7 @@ def harvest(roots: list[str], out_dir: Path, limit: int = 24) -> dict:
         specs.append({"key": key, "kind": cap["kind"], "digest": spec.digest()})
 
     report = {
-        "generated": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"),
+        # no timestamps: harvest output must be deterministic so ticks can gate on real change
         "roots_scanned": [str(r) for r in roots],
         "capabilities_found": len(capabilities),
         "specs_written": len(written),

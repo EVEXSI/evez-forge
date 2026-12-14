@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fish-audio-translate-voice"
+version = "0.1.0"
+description = "Transcribe a clip, translate it and voice it again with one Fish voice per speaker, plus both transcripts and new subtitles"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Steven V. Crawford-Maggard / EvezArt" }]
+
+[project.scripts]
+fish-audio-translate-voice = "fishaudiotranslatevoice.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fishaudiotranslatevoice*"]

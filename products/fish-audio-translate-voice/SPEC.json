@@ -1,0 +1,34 @@
+{
+  "audience": "independent builders",
+  "author": "Steven V. Crawford-Maggard / EvezArt",
+  "commands": [
+    {
+      "help": "Run fish-audio-translate-voice.",
+      "name": "run",
+      "output": "fish-audio-translate-voice: ready."
+    }
+  ],
+  "label": "fish-audio-translate-voice",
+  "license": "MIT",
+  "name": "fish-audio-translate-voice",
+  "origin": "skill:/opt/data/plugins/fish-audio/skills/fish-audio-translate-voice/SKILL.md",
+  "price_tiers": [
+    {
+      "blurb": "Full source, MIT. Self-serve forever.",
+      "name": "Open",
+      "price": "$0"
+    },
+    {
+      "blurb": "Priority fixes, packaged releases, email support.",
+      "name": "Pro",
+      "price": "$19"
+    },
+    {
+      "blurb": "Custom variant coded for you in one turn.",
+      "name": "Foundry",
+      "price": "$79"
+    }
+  ],
+  "tagline": "Transcribe a clip, translate it and voice it again with one Fish voice per speaker, plus both transcripts and new subtitles",
+  "version": "0.1.0"
+}

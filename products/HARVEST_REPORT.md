@@ -6,7 +6,7 @@
     "/opt/data/plugins",
     "/opt/data/cron"
   ],
-  "capabilities_found": 54,
+  "capabilities_found": 58,
   "specs_written": 24,
   "spec_files": [
     "/opt/data/ship/evez-forge/products/blender.spec.json",
